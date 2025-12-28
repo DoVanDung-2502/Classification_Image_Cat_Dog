@@ -1,0 +1,14 @@
+geopandas==1.1.1
+numpy==2.0.2
+pandas==2.2.2
+pandas-datareader==0.10.0
+pandas-gbq==0.29.2
+pandas-profiling==3.6.6
+pandasql==0.7.3
+pytorch-lightning==2.6.0
+scikit-learn==1.6.1
+tensorflow==2.19.0
+torch==2.8.0
+torchaudio==2.8.0
+torchvision==0.23.0
+torchmetrics==1.8.2
